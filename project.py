@@ -12,7 +12,7 @@ from tkinter import messagebox
 
 
 win= tk.Tk()
-win.title("MY PYTHON EXERCISE")
+win.title("MY PYTHON EXERCISE using tkinter")
 win.geometry("700x500")
 win.configure(background='black')
 win.resizable(False, False)
